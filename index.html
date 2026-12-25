@@ -1,0 +1,908 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#111827" />
+    <title>BNOB — Legal &amp; Safety | Brand New Open Box</title>
+    <meta
+      name="description"
+      content="BNOB (Brand New Open Box) legal pages: Privacy Policy, Account Deletion, Terms of Service (zero-tolerance UGC) and Safety Tips."
+    />
+    <link rel="icon" type="image/png" href="./icon-192.png" />
+    <style>
+      @font-face {
+        font-family: "Inter Variable";
+        font-style: normal;
+        font-display: swap;
+        font-weight: 100 900;
+        src: url("./inter-latin-ext.woff2") format("woff2");
+        unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+      }
+      @font-face {
+        font-family: "Inter Variable";
+        font-style: normal;
+        font-display: swap;
+        font-weight: 100 900;
+        src: url("./inter-latin.woff2") format("woff2");
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+      :root {
+        --obsidian: #111827;
+        --obsidian-soft: #1f2937;
+        --coral: #f97316;
+        --coral-dark: #ea580c;
+        --coral-soft: #fff7ed;
+        --ink: #1f2937;
+        --muted: #6b7280;
+        --line: #e5e7eb;
+        --bg: #f8fafc;
+        --white: #ffffff;
+        --radius: 16px;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+        -webkit-text-size-adjust: 100%;
+      }
+      body {
+        margin: 0;
+        font-family: "Inter Variable", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial, "Noto Sans KR", sans-serif;
+        color: var(--ink);
+        background: var(--bg);
+        line-height: 1.65;
+        font-size: 16px;
+      }
+      a {
+        color: var(--coral-dark);
+        text-underline-offset: 3px;
+      }
+      a:hover {
+        color: var(--obsidian);
+      }
+      .topbar {
+        background: var(--obsidian);
+        color: #fff;
+        padding: 18px 20px;
+        background-image: radial-gradient(700px 260px at 12% 0%, rgba(249, 115, 22, 0.28), transparent 70%);
+      }
+      .topbar-inner {
+        max-width: 920px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+      .brand-mark {
+        width: 46px;
+        height: 46px;
+        border-radius: 12px;
+        display: block;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+      }
+      .brand-name {
+        font-size: 22px;
+        font-weight: 800;
+        letter-spacing: -0.01em;
+        line-height: 1.1;
+        margin: 0;
+      }
+      .brand-sub {
+        margin: 2px 0 0;
+        font-size: 12.5px;
+        color: #d1d5db;
+      }
+      .brand-sub strong {
+        color: var(--coral);
+        font-weight: 700;
+      }
+      .tabs-wrap {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        background: rgba(255, 255, 255, 0.94);
+        backdrop-filter: blur(8px);
+        border-bottom: 1px solid var(--line);
+      }
+      .tabs {
+        max-width: 920px;
+        margin: 0 auto;
+        display: flex;
+        gap: 6px;
+        padding: 10px 16px;
+        overflow-x: auto;
+        scrollbar-width: none;
+      }
+      .tabs::-webkit-scrollbar {
+        display: none;
+      }
+      .tab {
+        appearance: none;
+        border: 1px solid transparent;
+        background: transparent;
+        color: var(--muted);
+        font: inherit;
+        font-size: 14px;
+        font-weight: 700;
+        padding: 9px 14px;
+        border-radius: 999px;
+        cursor: pointer;
+        white-space: nowrap;
+      }
+      .tab:hover {
+        color: var(--obsidian);
+        background: #f3f4f6;
+      }
+      .tab[aria-selected="true"] {
+        background: var(--obsidian);
+        color: #fff;
+      }
+      .tab:focus-visible,
+      .anchor-link:focus-visible {
+        outline: 3px solid rgba(249, 115, 22, 0.55);
+        outline-offset: 2px;
+      }
+      main {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 24px 16px 64px;
+      }
+      .panel {
+        background: var(--white);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 28px clamp(18px, 4vw, 40px) 34px;
+        box-shadow: 0 1px 2px rgba(17, 24, 39, 0.04), 0 10px 30px rgba(17, 24, 39, 0.05);
+      }
+      .panel[hidden] {
+        display: none;
+      }
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--coral-dark);
+        background: var(--coral-soft);
+        border: 1px solid #fed7aa;
+        border-radius: 999px;
+        padding: 4px 12px;
+        margin-bottom: 14px;
+      }
+      h1 {
+        font-size: clamp(26px, 4vw, 34px);
+        line-height: 1.2;
+        letter-spacing: -0.02em;
+        margin: 0 0 8px;
+        color: var(--obsidian);
+      }
+      h2 {
+        font-size: 19px;
+        line-height: 1.3;
+        margin: 30px 0 8px;
+        color: var(--obsidian);
+        letter-spacing: -0.01em;
+      }
+      h3 {
+        font-size: 15.5px;
+        margin: 20px 0 6px;
+        color: var(--obsidian);
+      }
+      p {
+        margin: 0 0 12px;
+      }
+      .meta {
+        color: var(--muted);
+        font-size: 13.5px;
+        margin: 0 0 20px;
+      }
+      .meta strong {
+        color: var(--ink);
+      }
+      ul,
+      ol {
+        margin: 0 0 14px;
+        padding-left: 22px;
+      }
+      li {
+        margin-bottom: 6px;
+      }
+      .callout {
+        border: 1px solid #fed7aa;
+        background: var(--coral-soft);
+        border-radius: 14px;
+        padding: 14px 16px;
+        margin: 16px 0 20px;
+        font-size: 14.5px;
+      }
+      .callout strong {
+        color: #9a3412;
+      }
+      .danger {
+        border-color: #fecaca;
+        background: #fef2f2;
+      }
+      .danger strong {
+        color: #991b1b;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 12px;
+        margin: 14px 0 20px;
+      }
+      .card {
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 14px 16px;
+        background: #fff;
+      }
+      .card h3 {
+        margin-top: 0;
+      }
+      .card p:last-child {
+        margin-bottom: 0;
+      }
+      .toc {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 0 0 18px;
+        padding: 0;
+        list-style: none;
+      }
+      .toc a {
+        display: inline-block;
+        font-size: 13px;
+        font-weight: 600;
+        text-decoration: none;
+        color: var(--obsidian-soft);
+        background: #f3f4f6;
+        border-radius: 999px;
+        padding: 5px 11px;
+      }
+      .toc a:hover {
+        background: var(--obsidian);
+        color: #fff;
+      }
+      .step {
+        display: flex;
+        gap: 12px;
+        margin-bottom: 12px;
+      }
+      .step-num {
+        flex: 0 0 28px;
+        height: 28px;
+        border-radius: 999px;
+        background: var(--obsidian);
+        color: #fff;
+        display: grid;
+        place-items: center;
+        font-weight: 800;
+        font-size: 13px;
+        margin-top: 1px;
+      }
+      .step p {
+        margin: 0;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 14px;
+        margin: 12px 0 20px;
+      }
+      th,
+      td {
+        text-align: left;
+        padding: 9px 10px;
+        border-bottom: 1px solid var(--line);
+        vertical-align: top;
+      }
+      th {
+        background: #f9fafb;
+        font-size: 12.5px;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        color: var(--muted);
+      }
+      footer {
+        border-top: 1px solid var(--line);
+        background: #fff;
+        padding: 22px 16px 36px;
+        color: var(--muted);
+        font-size: 13px;
+      }
+      .footer-inner {
+        max-width: 920px;
+        margin: 0 auto;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 20px;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 16px;
+      }
+      .skip {
+        position: absolute;
+        left: -9999px;
+      }
+      .skip:focus {
+        left: 12px;
+        top: 12px;
+        z-index: 50;
+        background: #fff;
+        padding: 8px 12px;
+        border-radius: 8px;
+      }
+      @media print {
+        .tabs-wrap,
+        footer,
+        .toc {
+          display: none;
+        }
+        .panel[hidden] {
+          display: block;
+        }
+        body {
+          background: #fff;
+        }
+        .panel {
+          border: none;
+          box-shadow: none;
+          padding: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+
+    <header class="topbar">
+      <div class="topbar-inner">
+        <img class="brand-mark" src="./icon-192.png" alt="BNOB app icon" width="46" height="46" />
+        <div>
+          <p class="brand-name">BNOB</p>
+          <p class="brand-sub"><strong>Brand New Open Box</strong> · Legal &amp; Safety</p>
+        </div>
+      </div>
+    </header>
+
+    <div class="tabs-wrap">
+      <nav class="tabs" role="tablist" aria-label="Legal and safety sections">
+        <button class="tab" role="tab" id="tab-privacy" aria-controls="panel-privacy" aria-selected="true">
+          Privacy Policy
+        </button>
+        <button class="tab" role="tab" id="tab-delete-account" aria-controls="panel-delete-account" aria-selected="false">
+          Account Deletion
+        </button>
+        <button class="tab" role="tab" id="tab-terms" aria-controls="panel-terms" aria-selected="false">
+          Terms of Service
+        </button>
+        <button class="tab" role="tab" id="tab-safety" aria-controls="panel-safety" aria-selected="false">
+          Safety Tips
+        </button>
+      </nav>
+    </div>
+
+    <main id="content">
+      <!-- ══════════════════════════════════════════════════════════════════ -->
+      <!-- PRIVACY POLICY                                                     -->
+      <!-- ══════════════════════════════════════════════════════════════════ -->
+      <section class="panel" id="panel-privacy" role="tabpanel" aria-labelledby="tab-privacy">
+        <span class="eyebrow">Privacy Policy</span>
+        <h1>Privacy Policy for BNOB</h1>
+        <p class="meta">
+          <strong>Effective date:</strong> December 25, 2026 ·
+          <strong>Contact:</strong> <a href="mailto:bnob.support@gmail.com">bnob.support@gmail.com</a>
+        </p>
+
+        <p>
+          This Privacy Policy explains how BNOB — Brand New Open Box ("BNOB", "we", "us") collects, uses, and
+          shares information when you use the BNOB mobile application and related services (the "Service"), a
+          local secondhand marketplace for users in Canada and the United States.
+        </p>
+
+        <ul class="toc">
+          <li><a href="#privacy-collect">1. Information we collect</a></li>
+          <li><a href="#privacy-use">2. How we use information</a></li>
+          <li><a href="#privacy-visible">3. What other users can see</a></li>
+          <li><a href="#privacy-share">4. Sharing of information</a></li>
+          <li><a href="#privacy-payments">5. Payments</a></li>
+          <li><a href="#privacy-retention">6. Retention and deletion</a></li>
+          <li><a href="#privacy-rights">7. Your choices and rights</a></li>
+          <li><a href="#privacy-children">8. Children</a></li>
+          <li><a href="#privacy-security">9. Security</a></li>
+          <li><a href="#privacy-changes">10. Changes to this policy</a></li>
+          <li><a href="#privacy-contact">11. Contact</a></li>
+        </ul>
+
+        <h2 id="privacy-collect">1. Information we collect</h2>
+        <ul>
+          <li>
+            <strong>Account information:</strong> your name, email address, and profile details you provide when
+            you create an account.
+          </li>
+          <li>
+            <strong>Listing content:</strong> photos, titles, descriptions, prices, and categories of items you
+            post.
+          </li>
+          <li>
+            <strong>Approximate location:</strong> the city and the first three characters of your postal or ZIP
+            code, used to show listings near you. We do not collect precise GPS location, and we never ask for
+            or store a full home address.
+          </li>
+          <li>
+            <strong>Communications:</strong> messages you exchange with other users through the Service, and
+            reports you submit about listings or users.
+          </li>
+          <li>
+            <strong>Device and usage information:</strong> device type, operating system, app version, and basic
+            diagnostic logs needed to operate and secure the Service.
+          </li>
+        </ul>
+
+        <h2 id="privacy-use">2. How we use information</h2>
+        <ul>
+          <li>To operate the marketplace: display listings, enable search, favourites, and messaging between buyers and sellers.</li>
+          <li>To keep the community safe: review reports, enforce our Terms of Service, and prevent fraud and abuse.</li>
+          <li>To improve the Service and fix problems.</li>
+          <li>To respond to your support and privacy requests.</li>
+        </ul>
+
+        <h2 id="privacy-visible">3. What other users can see</h2>
+        <p>
+          Your public profile name, your listings (including photos, price, city, and postal-code area), and any
+          information you choose to share in messages are visible to other users. Do not post personal information
+          such as your full home address, banking details, or verification codes in listings or messages.
+        </p>
+
+        <h2 id="privacy-share">4. Sharing of information</h2>
+        <p>We do not sell your personal information. We share information only:</p>
+        <ul>
+          <li>With service providers that host our infrastructure or process data on our behalf, under contractual confidentiality obligations.</li>
+          <li>When required by law, or to protect the rights, safety, and property of our users or the public.</li>
+          <li>In connection with a merger, acquisition, or sale of assets, with notice to you.</li>
+        </ul>
+
+        <h2 id="privacy-payments">5. Payments</h2>
+        <p>
+          Buyers and sellers arrange payment directly with each other (for example, Interac e-Transfer, Venmo,
+          Zelle, or cash). We do not collect or store your banking credentials or card numbers, and we do not
+          process or hold payments.
+        </p>
+
+        <h2 id="privacy-retention">6. Retention and deletion</h2>
+        <p>
+          We keep account and listing information while your account is active. You can delete your account at
+          any time in the app (<strong>Settings → Delete account</strong>) or by following the instructions on
+          our <a href="#delete-account" data-open-tab="delete-account">Account Deletion</a> page. When you delete
+          your account, we delete your profile, listings, favourites, and messages, except where we must retain
+          limited records for legal, security, or fraud-prevention purposes.
+        </p>
+
+        <h2 id="privacy-rights">7. Your choices and rights</h2>
+        <p>
+          You may access, correct, or delete your personal information by contacting us at
+          <a href="mailto:bnob.support@gmail.com">bnob.support@gmail.com</a>. Depending on where you live (for
+          example, under Canada's PIPEDA or applicable US state privacy laws), you may have additional rights,
+          which we will honour in accordance with applicable law.
+        </p>
+
+        <h2 id="privacy-children">8. Children</h2>
+        <p>
+          The Service is not directed to children under 13 (or the minimum age required in your jurisdiction),
+          and we do not knowingly collect personal information from them.
+        </p>
+
+        <h2 id="privacy-security">9. Security</h2>
+        <p>
+          We use encryption in transit (HTTPS) and reasonable administrative and technical safeguards to protect
+          your information. No method of transmission or storage is completely secure.
+        </p>
+
+        <h2 id="privacy-changes">10. Changes to this policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time. We will post the updated version with a new
+          effective date and, for material changes, provide notice in the app.
+        </p>
+
+        <h2 id="privacy-contact">11. Contact</h2>
+        <p>
+          Questions about this Privacy Policy:
+          <a href="mailto:bnob.support@gmail.com">bnob.support@gmail.com</a>
+        </p>
+      </section>
+
+      <!-- ══════════════════════════════════════════════════════════════════ -->
+      <!-- ACCOUNT DELETION                                                   -->
+      <!-- ══════════════════════════════════════════════════════════════════ -->
+      <section class="panel" id="panel-delete-account" role="tabpanel" aria-labelledby="tab-delete-account" hidden>
+        <span class="eyebrow">Account Deletion</span>
+        <h1>Delete your BNOB account</h1>
+        <p class="meta">
+          <strong>App:</strong> BNOB — Brand New Open Box ·
+          <strong>Developer contact:</strong> <a href="mailto:bnob.support@gmail.com">bnob.support@gmail.com</a>
+        </p>
+
+        <p>
+          You can delete your BNOB account and associated data in either of these ways:
+        </p>
+
+        <div class="step">
+          <span class="step-num">1</span>
+          <p>
+            <strong>In the app:</strong> open BNOB, go to <strong>Settings → Delete account</strong>, and confirm.
+            Deletion happens immediately.
+          </p>
+        </div>
+        <div class="step">
+          <span class="step-num">2</span>
+          <p>
+            <strong>By email:</strong> write to
+            <a href="mailto:bnob.support@gmail.com?subject=Delete%20my%20account">bnob.support@gmail.com</a>
+            from the email address on your account with the subject "Delete my account".
+          </p>
+        </div>
+
+        <h2>What is deleted</h2>
+        <ul>
+          <li>Your profile (display name, email address, and account settings).</li>
+          <li>Your listings and their photos.</li>
+          <li>Your favourites (saved listings).</li>
+          <li>Your conversations and messages.</li>
+          <li>Your blocked-user list.</li>
+        </ul>
+
+        <h2>What may be kept</h2>
+        <p>
+          Limited records may be retained where required for legal, security, or fraud-prevention purposes, as
+          described in our <a href="#privacy" data-open-tab="privacy">Privacy Policy</a>. Moderation reports you
+          submitted are anonymised (no longer linked to your account) and kept only to help keep the marketplace
+          safe.
+        </p>
+
+        <div class="callout danger">
+          <strong>This action cannot be undone.</strong> Deletion requests sent by email are completed within 30
+          days. In-app deletion is immediate.
+        </div>
+
+        <p class="meta">Last updated: December 25, 2026</p>
+      </section>
+
+      <!-- ══════════════════════════════════════════════════════════════════ -->
+      <!-- TERMS OF SERVICE                                                   -->
+      <!-- ══════════════════════════════════════════════════════════════════ -->
+      <section class="panel" id="panel-terms" role="tabpanel" aria-labelledby="tab-terms" hidden>
+        <span class="eyebrow">Terms of Service</span>
+        <h1>Terms of Service</h1>
+        <p class="meta">
+          <strong>Effective date:</strong> December 25, 2026 ·
+          <strong>Contact:</strong> <a href="mailto:bnob.support@gmail.com">bnob.support@gmail.com</a>
+        </p>
+
+        <p>
+          These Terms of Service ("Terms") govern your use of BNOB — Brand New Open Box (the "Service"), a local
+          marketplace for buying and selling secondhand and open-box items in Canada and the United States. By
+          creating an account, posting a listing, sending a message, or otherwise using the Service, you agree to
+          these Terms. If you do not agree, do not use the Service.
+        </p>
+
+        <h2>1. Eligibility and accounts</h2>
+        <ul>
+          <li>You must be at least 13 years old (or the minimum age of digital consent where you live) and have the legal capacity to enter into these Terms. If you are under the age of majority, you need a parent or guardian's permission.</li>
+          <li>You are responsible for the information you provide and for keeping your account credentials secure. You may not impersonate anyone or create accounts to evade a ban.</li>
+          <li>You can delete your account at any time in <strong>Settings → Delete account</strong>.</li>
+        </ul>
+
+        <h2>2. What you may not post or do — zero tolerance</h2>
+        <div class="callout danger">
+          <strong>BNOB has zero tolerance for prohibited items and abusive conduct.</strong> Listings or accounts
+          that break these rules are removed, and repeat or serious offenders are banned. We report serious
+          threats or illegal activity to law enforcement where required.
+        </div>
+
+        <h3>Prohibited items</h3>
+        <p>You may not list, sell, or request:</p>
+        <ul>
+          <li>Illegal goods or services, stolen property, or items you do not have the right to sell.</li>
+          <li>Weapons, ammunition, explosives, or restricted knives.</li>
+          <li>Drugs, controlled substances, cannabis products, tobacco, vaping products, or alcohol.</li>
+          <li>Counterfeit goods, replicas presented as authentic, or items that infringe intellectual property rights.</li>
+          <li>Recalled, unsafe, or expired products, including recalled car seats and helmets.</li>
+          <li>Live animals, or products derived from endangered species.</li>
+          <li>Adult content or services, and anything sexualising minors.</li>
+          <li>Personal data, accounts, logins, gift-card codes, or financial instruments.</li>
+          <li>Prescription medical devices, medicines, or other regulated health products.</li>
+          <li>Anything that breaks applicable Canadian or US law or the rules of a local marketplace.</li>
+        </ul>
+
+        <h3>Prohibited conduct</h3>
+        <ul>
+          <li>Harassment, bullying, threats, hate speech, discriminatory or demeaning content, or encouraging self-harm.</li>
+          <li>Scams or fraud, including fake payment "confirmation" emails, overpayment or refund tricks, phishing links, and requests for deposits before an item is seen.</li>
+          <li>Spam, mass posting, off-platform link spam, or misleading listings (wrong photos, wrong category, bait pricing).</li>
+          <li>Publishing or requesting personal information of others (doxxing), including full addresses, phone numbers, or banking details.</li>
+          <li>Asking for or sharing banking passwords, one-time verification codes, or security-question answers.</li>
+          <li>Using the Service for recruiting, trafficking, or any other illegal purpose.</li>
+        </ul>
+
+        <h2>3. Listings and user-generated content</h2>
+        <ul>
+          <li>You are solely responsible for your listings, photos, descriptions, and messages, and for the accuracy of what you post.</li>
+          <li>You keep ownership of your content and grant BNOB a non-exclusive, worldwide, royalty-free licence to host, display, and distribute your listings within the Service and to promote the Service, so that buyers can find them. This licence ends when you delete the content or your account, except for backups or legal retention.</li>
+          <li>Photos of your own items must be of the actual item you are selling — please use real photos.</li>
+          <li>BNOB may review, reorder, hide, or remove any listing or message, with or without notice, if it violates these Terms or applicable law.</li>
+          <li>
+            <strong>AI-assisted drafts:</strong> the Service can suggest a title and description from your photo or
+            input ("AI draft"). You are responsible for reviewing and editing the draft before posting, and for
+            making sure the listing is accurate. AI-assisted content is subject to the same rules as any other
+            content and can be reported.
+          </li>
+        </ul>
+
+        <h2>4. Transactions are between buyer and seller</h2>
+        <ul>
+          <li>BNOB is a venue that connects buyers and sellers. It does not buy, sell, own, store, ship, or deliver the items listed, and it does not process payments or hold money in escrow.</li>
+          <li>Buyers and sellers deal directly with each other. Agree on the price, condition, pickup or delivery, and payment method before concluding a deal, and inspect items before paying.</li>
+          <li>We do not guarantee that any listing will be sold, or that any buyer or seller will complete a transaction. We do not assume ownership of items posted by users.</li>
+        </ul>
+
+        <h2>5. Reporting, blocking and moderation</h2>
+        <ul>
+          <li>Every listing, user profile and chat offers in-app <strong>Report</strong> and <strong>Block</strong> controls. Reports go to our moderation process, and we review reports along with the rules in Section 2.</li>
+          <li>Blocking a user immediately hides their listings and chats from you.</li>
+          <li>We aim to review reports within a few business days. Depending on the severity, a report may result in removal, a warning, or a temporary or permanent ban. We may also report serious illegality to law enforcement.</li>
+          <li>You can appeal a moderation decision by emailing <a href="mailto:bnob.support@gmail.com">bnob.support@gmail.com</a>.</li>
+        </ul>
+
+        <h2>6. Safety</h2>
+        <p>
+          Please follow the <a href="#safety" data-open-tab="safety">Safety Tips</a>. Never share verification
+          codes or banking passwords, and never send money in advance for an item you have not seen. Meet in a
+          public place for higher-value items.
+        </p>
+
+        <h2>7. Copyright and intellectual property</h2>
+        <p>
+          If you believe content on BNOB infringes your copyright or trademark, contact
+          <a href="mailto:bnob.support@gmail.com">bnob.support@gmail.com</a> with the details of the content and
+          the basis of the claim. We will review and remove infringing content and may suspend repeat infringers.
+        </p>
+
+        <h2>8. Disclaimers and limitation of liability</h2>
+        <p>
+          The Service is provided on an "as is" and "as available" basis, without warranties of any kind, express
+          or implied, including merchantability, fitness for a particular purpose, or non-infringement. BNOB does
+          not verify user identities, and the Service is not a background-check or escrow service. You are
+          responsible for the items you buy or sell. To the maximum extent permitted by law, BNOB is not liable
+          for indirect, incidental, special, or consequential damages, or for lost profits or data arising from
+          your use of the Service or from any interaction between users.
+        </p>
+
+        <h2>9. Termination and changes</h2>
+        <ul>
+          <li>You may stop using the Service and delete your account at any time.</li>
+          <li>We may suspend or terminate access if you violate these Terms, if we are required by law, or to protect users.</li>
+          <li>We may update these Terms from time to time. For material changes, we will provide notice in the app. Continued use after changes means you accept the updated Terms.</li>
+        </ul>
+
+        <h2>10. Governing law</h2>
+        <p>
+          These Terms are governed by the laws of the Province of Ontario and the federal laws of Canada
+          applicable there, without regard to conflict-of-law principles. If you are a consumer, you keep any
+          rights you have under the mandatory law of your home province or state.
+        </p>
+
+        <h2>11. Contact</h2>
+        <p>
+          Questions about these Terms:
+          <a href="mailto:bnob.support@gmail.com">bnob.support@gmail.com</a>
+        </p>
+      </section>
+
+      <!-- ══════════════════════════════════════════════════════════════════ -->
+      <!-- SAFETY TIPS                                                        -->
+      <!-- ══════════════════════════════════════════════════════════════════ -->
+      <section class="panel" id="panel-safety" role="tabpanel" aria-labelledby="tab-safety" hidden>
+        <span class="eyebrow">Safety Tips</span>
+        <h1>Safety Tips for buying and selling on BNOB</h1>
+        <p class="meta">
+          North American meetup &amp; Interac e-Transfer tips · Effective December 25, 2026
+        </p>
+
+        <div class="callout">
+          <strong>The golden rule:</strong> see the item first, pay in person, and never send money in advance
+          for something you have not inspected.
+        </div>
+
+        <div class="grid">
+          <div class="card">
+            <h3>1. Meet in public — ideally a Safe Exchange Zone</h3>
+            <p>
+              For higher-value items (phones, bikes, furniture, electronics), meet at a police-station Safe
+              Exchange Zone, a shopping mall entrance, or a busy café in daylight. Bring a friend.
+            </p>
+          </div>
+          <div class="card">
+            <h3>2. Inspect before you pay</h3>
+            <p>
+              Test electronics: turn them on, check the IMEI/serial, battery health, and that they are unlocked.
+              Check tires for tread depth and repairs; check furniture for cracks or pests; check bikes and
+              kids' gear for rust, brakes, and recalled parts.
+            </p>
+          </div>
+          <div class="card">
+            <h3>3. Interac e-Transfer: know the scams</h3>
+            <ul>
+              <li>Never share your online banking password, security questions, or one-time codes.</li>
+              <li>
+                A real e-Transfer payment is NOT an email saying "funds are pending" or "complete the deposit by
+                sending money back". Check your bank account directly — do not trust links in emails or texts.
+              </li>
+              <li>
+                Never accept a payment asking you to return part of an "overpayment". Report it and stop
+                communicating with that person.
+              </li>
+              <li>Use auto-deposit or confirm receipt in your own banking app before handing over the item.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>4. Never share verification codes</h3>
+            <p>
+              A real buyer or seller never needs your SMS/email verification code, bank login, or ID photo. If
+              someone asks for a code, it is a scam. Stop and report them.
+            </p>
+          </div>
+          <div class="card">
+            <h3>5. Porch pickup and curb alerts</h3>
+            <p>
+              Porch pickup is the North American contactless handoff: after payment is confirmed, the item is left
+              on the porch. For curb alerts, only take what is really free, confirm the postal prefix (FSA) matches
+              the listing, and inspect before you load. Never post your exact home address — BNOB only shows the
+              city and the first 3 characters of your postal code.
+            </p>
+          </div>
+          <div class="card">
+            <h3>6. Shipping safely</h3>
+            <p>
+              Use tracked shipping, get the tracking number, and only ship after payment is confirmed. Avoid
+              wiring money for items you have not seen; be wary of requests for "delivery fees" paid in advance.
+            </p>
+          </div>
+          <div class="card">
+            <h3>7. Venmo &amp; Zelle (USA)</h3>
+            <p>
+              Venmo and Zelle are common for local US deals, but payments to strangers are usually not
+              refundable. Use goods-and-services when possible, and never send money to "unlock" or "upgrade" a
+              payment.
+            </p>
+          </div>
+          <div class="card">
+            <h3>8. Protect your privacy</h3>
+            <p>
+              Do not share your full home address, banking details, verification codes, or copies of your ID in
+              listings or chats. Use the in-app chat until you are confident.
+            </p>
+          </div>
+        </div>
+
+        <h2>If something feels wrong</h2>
+        <ol>
+          <li>
+            <strong>Report the listing or user inside BNOB.</strong> Tap <em>Report listing</em> on any listing or
+            the flag icon in a chat. Choose a reason (Scam or fraud, Prohibited item, Counterfeit, Harassment or
+            hate, Spam, Other) and add details.
+          </li>
+          <li>
+            <strong>Block the user.</strong> Their listings and chats are hidden from you immediately.
+          </li>
+          <li>
+            <strong>Contact your bank or payment service</strong> right away if you sent money or shared financial
+            details.
+          </li>
+          <li>
+            <strong>Report fraud in Canada:</strong> Canadian Anti-Fraud Centre at 1-888-495-8501 or
+            <a href="https://antifraudcentre-centreantifraude.ca" target="_blank" rel="noopener noreferrer">antifraudcentre-centreantifraude.ca</a>.
+            In an emergency, call 911.
+          </li>
+          <li>
+            <strong>In the US:</strong> report scams to the FTC at
+            <a href="https://reportfraud.ftc.gov" target="_blank" rel="noopener noreferrer">reportfraud.ftc.gov</a>
+            and to your local police department.
+          </li>
+        </ol>
+
+        <p>
+          BNOB does not arrange payments, does not hold money in escrow, and does not guarantee any transaction.
+          Trade carefully, meet wisely, and pass good things on.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <div>© 2026 BNOB — Brand New Open Box · Effective December 25, 2026</div>
+        <div class="footer-links">
+          <a href="#privacy" data-open-tab="privacy">Privacy</a>
+          <a href="#delete-account" data-open-tab="delete-account">Account Deletion</a>
+          <a href="#terms" data-open-tab="terms">Terms</a>
+          <a href="#safety" data-open-tab="safety">Safety</a>
+          <a href="mailto:bnob.support@gmail.com">bnob.support@gmail.com</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var TABS = ['privacy', 'delete-account', 'terms', 'safety'];
+        var tabs = TABS.map(function (id) {
+          return document.getElementById('tab-' + id);
+        });
+        var panels = TABS.map(function (id) {
+          return document.getElementById('panel-' + id);
+        });
+
+        function show(id, updateHash) {
+          if (TABS.indexOf(id) === -1) id = 'privacy';
+          TABS.forEach(function (name, i) {
+            var selected = name === id;
+            tabs[i].setAttribute('aria-selected', selected ? 'true' : 'false');
+            tabs[i].tabIndex = selected ? 0 : -1;
+            panels[i].hidden = !selected;
+          });
+          if (updateHash) {
+            if (history.replaceState) history.replaceState(null, '', '#' + id);
+            else location.hash = id;
+          }
+          var heading = panels[TABS.indexOf(id)].querySelector('h1');
+          if (heading) heading.setAttribute('tabindex', '-1');
+        }
+
+        function fromHash() {
+          var hash = (location.hash || '').replace(/^#/, '');
+          if (hash === 'privacy-collect' || hash.indexOf('privacy') === 0) hash = 'privacy';
+          return TABS.indexOf(hash) !== -1 ? hash : 'privacy';
+        }
+
+        tabs.forEach(function (tab, i) {
+          tab.tabIndex = i === 0 ? 0 : -1;
+          tab.addEventListener('click', function () {
+            show(TABS[i], true);
+          });
+          tab.addEventListener('keydown', function (e) {
+            if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+            e.preventDefault();
+            var next = (i + (e.key === 'ArrowRight' ? 1 : -1) + TABS.length) % TABS.length;
+            tabs[next].focus();
+            show(TABS[next], true);
+          });
+        });
+
+        document.addEventListener('click', function (e) {
+          var link = e.target.closest ? e.target.closest('[data-open-tab]') : null;
+          if (!link) return;
+          e.preventDefault();
+          var id = link.getAttribute('data-open-tab');
+          show(id, true);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        window.addEventListener('hashchange', function () {
+          show(fromHash(), false);
+        });
+
+        show(fromHash(), false);
+      })();
+    </script>
+  </body>
+</html>
