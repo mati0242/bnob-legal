@@ -11,6 +11,6 @@ https://mati0242.github.io/bnob-legal/
 | Terms of Service | https://mati0242.github.io/bnob-legal/#terms |
 | Safety Tips | https://mati0242.github.io/bnob-legal/#safety |
 
-Support & privacy contact: bnob.support@gmail.com
+Support & privacy contact: bymatikim@gmail.com
 
 Single-page static site (self-contained `index.html`, bundled Inter fonts, no external CDNs). Tab selection follows the URL hash (`#privacy`, `#delete-account`, `#terms`, `#safety`).
