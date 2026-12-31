@@ -14,3 +14,7 @@ https://mati0242.github.io/bnob-legal/
 Support & privacy contact: bymatikim@gmail.com
 
 Single-page static site (self-contained `index.html`, bundled Inter fonts, no external CDNs). Tab selection follows the URL hash (`#privacy`, `#delete-account`, `#terms`, `#safety`).
+
+## Other pages hosted here
+
+- **Dosirak (도시락)** legal pages (`ca.dosirak.app`): https://mati0242.github.io/bnob-legal/dosirak/ — Privacy Policy, Account Deletion, Terms of Service, Allergens & Food Safety. See [`dosirak/README.md`](dosirak/README.md).
