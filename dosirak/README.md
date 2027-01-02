@@ -11,7 +11,7 @@ Live URL: https://mati0242.github.io/bnob-legal/dosirak/
 | Terms of Service | https://mati0242.github.io/bnob-legal/dosirak/#terms |
 | Allergens & Food Safety | https://mati0242.github.io/bnob-legal/dosirak/#allergens |
 
-Contact: mati0242@gmail.com
+Contact: bymatikim@gmail.com
 
 Single-page static site (self-contained `index.html`, bundled icons, no external CDNs). Tab selection follows the URL hash (`#privacy`, `#delete-account`, `#terms`, `#allergens`).
 
